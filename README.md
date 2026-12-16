@@ -962,8 +962,8 @@ without retyping the subtree command.
 
 ## Used By
 
-- [Shilo/multi-server-test](https://github.com/Shilo/multi-server-test) - uses
-  PackRat for downloadable world/content pack loading.
+- [Shilo/multi-server-test](https://github.com/Shilo/multi-server-test) - One-project Godot 4.6 spike proving a small online-world topology.<br>
+  Uses PackRat to load downloadable world and content packs.
 
 ## License
 
