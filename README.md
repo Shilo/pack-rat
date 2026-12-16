@@ -4,6 +4,8 @@
 
 **Your helpful little companion to fetch, stash, and mount your cheesy content.** A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
 
+[Live demo](https://shilo.github.io/pack-rat/) · [Brand assets](docs/brand.md)
+
 ```gdscript
 var result: PackRatResult = await PackRat.load_resource_pack("https://example.com/packs/hub.pck")
 ```

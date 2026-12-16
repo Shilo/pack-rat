@@ -107,6 +107,7 @@ jobs:
       - name: Export Web demo
         run: |
           godot --headless --path . --export-release "Web" "$EXPORT_ROOT/web/index.html"
+          cp docs/brand/og.png "$EXPORT_ROOT/web/og.png"
 
       - name: Package Web demo
         run: |
