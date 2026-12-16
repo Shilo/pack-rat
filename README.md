@@ -1,10 +1,14 @@
-<img src="icon.svg" alt="PackRat icon" width="128">
-
-# PackRat
+<h1 align="center">
+  <a href="https://shilo.github.io/pack-rat/">
+    <img src="icon.svg" width="128" alt="PackRat icon">
+  </a>
+  <br>
+  PackRat
+</h1>
 
 **Your helpful little companion to fetch, stash, and mount your cheesy content.** A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
 
-[Live demo](https://shilo.github.io/pack-rat/) · [Brand assets](docs/brand.md)
+**[Live demo](https://shilo.github.io/pack-rat/)** · [Brand assets](docs/brand.md)
 
 ```gdscript
 var result: PackRatResult = await PackRat.load_resource_pack("https://example.com/packs/hub.pck")
